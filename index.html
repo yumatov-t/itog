@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boostify — Масштабируйте рост вашего продукта с ИИ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Boostify — главная">
+        <span class="brand__mark" aria-hidden="true">B</span>
+        <span class="brand__name">Boostify</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#features">Возможности</a></li>
+          <li><a class="nav__link" href="#workflow">Как работает</a></li>
+          <li><a class="nav__link" href="#pricing">Тарифы</a></li>
+          <li><a class="nav__link" href="#faq">Вопросы</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost" href="#pricing">Войти</a>
+        <a class="btn btn--primary" href="#cta">Начать бесплатно</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">AI Growth &amp; Conversion Platform</p>
+          <h1 id="hero-title" class="hero__title">Превращайте трафик в стабильный рост выручки</h1>
+          <p class="hero__subtitle">
+            Boostify анализирует поведение пользователей, запускает персонализированные сценарии
+            и оптимизирует воронки конверсии без ручной рутины и долгих спринтов.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="#cta">Запустить за 5 минут</a>
+            <a class="btn btn--secondary btn--lg" href="#features">Смотреть возможности</a>
+          </div>
+          <div class="hero__meta">
+            <span>14 дней бесплатно</span>
+            <span aria-hidden="true">·</span>
+            <span>Карта не требуется</span>
+            <span aria-hidden="true">·</span>
+            <span>Интеграция в 1 тег</span>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="dashboard-card" role="img" aria-label="Превью аналитического дашборда Boostify с ростом конверсии на 38 процентов">
+            <div class="dashboard-card__top">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--amber"></span>
+              <span class="dot dot--green"></span>
+              <span class="dashboard-card__label">Boostify Live Funnel</span>
+            </div>
+            <div class="dashboard-card__body">
+              <div class="kpi-row">
+                <div class="kpi-box">
+                  <span class="kpi-box__title">Конверсия в заявку</span>
+                  <strong class="kpi-box__val">+38.4%</strong>
+                  <span class="kpi-box__trend kpi-box__trend--up">↑ за последние 30 дней</span>
+                </div>
+                <div class="kpi-box">
+                  <span class="kpi-box__title">Средний чек</span>
+                  <strong class="kpi-box__val">$142</strong>
+                  <span class="kpi-box__trend kpi-box__trend--up">↑ +19% апсейл</span>
+                </div>
+              </div>
+              <div class="bars" aria-hidden="true">
+                <div class="bar-col"><span style="height: 42%"></span><small>Пн</small></div>
+                <div class="bar-col"><span style="height: 55%"></span><small>Вт</small></div>
+                <div class="bar-col"><span style="height: 51%"></span><small>Ср</small></div>
+                <div class="bar-col"><span style="height: 70%"></span><small>Чт</small></div>
+                <div class="bar-col"><span style="height: 66%"></span><small>Пт</small></div>
+                <div class="bar-col"><span style="height: 86%"></span><small>Сб</small></div>
+                <div class="bar-col"><span style="height: 95%"></span><small>Вс</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF / METRICS -->
+    <section class="metrics" aria-label="Ключевые показатели платформы">
+      <div class="container metrics__grid">
+        <article class="metric-item">
+          <strong class="metric-item__num">3.2×</strong>
+          <p class="metric-item__desc">Средний рост конверсии целевых страниц после подключения сценариев</p>
+        </article>
+        <article class="metric-item">
+          <strong class="metric-item__num">&lt; 45 мс</strong>
+          <p class="metric-item__desc">Время ответа движка персонализации без влияния на скорость загрузки</p>
+        </article>
+        <article class="metric-item">
+          <strong class="metric-item__num">1 400+</strong>
+          <p class="metric-item__desc">SaaS- и продуктовых команд масштабируют рост с Boostify ежедневно</p>
+        </article>
+        <article class="metric-item">
+          <strong class="metric-item__num">99.99%</strong>
+          <p class="metric-item__desc">Гарантированный аптайм инфраструктуры с распределённой сетью узлов</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Возможности</p>
+          <h2 id="features-title" class="section__title">Всё для роста конверсии в одном месте</h2>
+          <p class="section__subtitle">
+            Собирайте гипотезы, запускайте сегментированные экраны и измеряйте реальный вклад каждого изменения в выручку.
+          </p>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">01</div>
+            <h3 class="feature-card__title">Умная сегментация трафика</h3>
+            <p class="feature-card__text">
+              Определяйте источник перехода, устройство и стадию воронки в реальном времени, чтобы показывать релевантное предложение.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">02</div>
+            <h3 class="feature-card__title">A/B и многовариантные тесты</h3>
+            <p class="feature-card__text">
+              Сравнивайте заголовки, офферы и формы с автоматическим распределением трафика в пользу победившего варианта.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">03</div>
+            <h3 class="feature-card__title">Аналитика воронки и когорт</h3>
+            <p class="feature-card__text">
+              Отслеживайте узкие места на каждом шаге — от первого клика до оплаты подписки или оформленного демо.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">04</div>
+            <h3 class="feature-card__title">Готовые SaaS-шаблоны</h3>
+            <p class="feature-card__text">
+              Запускайте проверенные блоки: тарифные таблицы, калькуляторы выгоды, социальные доказательства и формы захвата.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">05</div>
+            <h3 class="feature-card__title">Webhooks и CRM-интеграции</h3>
+            <p class="feature-card__text">
+              Передавайте события и лиды напрямую в CRM, аналитические хранилища и мессенджеры команды без задержек.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">06</div>
+            <h3 class="feature-card__title">Контроль доступа и ролей</h3>
+            <p class="feature-card__text">
+              Разделяйте права маркетологов, продактов и разработчиков с историей публикаций и мгновенным откатом.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKFLOW -->
+    <section id="workflow" class="section workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Процесс запуска</p>
+          <h2 id="workflow-title" class="section__title">Три шага до первых результатов</h2>
+          <p class="section__subtitle">
+            Не нужно переписывать фронтенд или ждать релиза в основном репозитории.
+          </p>
+        </div>
+
+        <ol class="steps__grid">
+          <li class="step-card">
+            <span class="step-card__num">Шаг 01</span>
+            <h3 class="step-card__title">Подключите скрипт</h3>
+            <p class="step-card__text">
+              Добавьте лёгкий фрагмент кода в шапку сайта или подключите через тег-менеджер за пару минут.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-card__num">Шаг 02</span>
+            <h3 class="step-card__title">Настройте сценарий</h3>
+            <p class="step-card__text">
+              Выберите целевое действие, задайте правила показа для сегментов и запустите эксперимент.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-card__num">Шаг 03</span>
+            <h3 class="step-card__title">Масштабируйте рост</h3>
+            <p class="step-card__text">
+              Закрепляйте лучшие гипотезы на 100% аудитории и регулярно повышайте конверсию продукта.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Тарифы</p>
+          <h2 id="pricing-title" class="section__title">Прозрачные планы под любую стадию</h2>
+          <p class="section__subtitle">
+            Начинайте с бесплатного периода и меняйте тариф по мере роста трафика.
+          </p>
+        </div>
+
+        <div class="pricing__grid">
+          <article class="price-card">
+            <h3 class="price-card__name">Starter</h3>
+            <p class="price-card__desc">Для стартапов и первых лендингов</p>
+            <div class="price-card__amount">$29<span>/мес</span></div>
+            <ul class="price-card__list">
+              <li>До 25 000 уникальных посетителей</li>
+              <li>До 5 активных экспериментов</li>
+              <li>Базовая аналитика воронки</li>
+              <li>Поддержка по email</li>
+            </ul>
+            <a class="btn btn--secondary btn--block" href="#cta">Выбрать Starter</a>
+          </article>
+
+          <article class="price-card price-card--featured">
+            <span class="badge">Популярный выбор</span>
+            <h3 class="price-card__name">Growth</h3>
+            <p class="price-card__desc">Для растущих SaaS- и продуктовых команд</p>
+            <div class="price-card__amount">$79<span>/мес</span></div>
+            <ul class="price-card__list">
+              <li>До 150 000 уникальных посетителей</li>
+              <li>Неограниченные сценарии и A/B-тесты</li>
+              <li>Сегментация по источникам и UTM</li>
+              <li>CRM и webhook-интеграции</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="#cta">Начать Growth</a>
+          </article>
+
+          <article class="price-card">
+            <h3 class="price-card__name">Scale</h3>
+            <p class="price-card__desc">Для крупных проектов и высоких нагрузок</p>
+            <div class="price-card__amount">$199<span>/мес</span></div>
+            <ul class="price-card__list">
+              <li>От 500 000+ посетителей в месяц</li>
+              <li>SLA 99.99% и выделенные узлы</li>
+              <li>Расширенный доступ к ролям и логам</li>
+              <li>Персональный менеджер и онбординг</li>
+            </ul>
+            <a class="btn btn--secondary btn--block" href="#cta">Связаться с нами</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title" class="section__title">Частые вопросы</h2>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq-item" open>
+            <summary class="faq-item__q">Замедлит ли Boostify загрузку сайта?</summary>
+            <p class="faq-item__a">
+              Нет. Скрипт загружается асинхронно, весит минимум и работает с защитой от мигания контента, сохраняя высокие показатели Core Web Vitals.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__q">Нужны ли навыки программирования для запуска сценариев?</summary>
+            <p class="faq-item__a">
+              Базовые тесты и изменения текстов или офферов можно запускать без кода, а при необходимости подключать кастомные события и API.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__q">Можно ли отменить подписку или сменить тариф?</summary>
+            <p class="faq-item__a">
+              Да, тариф можно повысить, понизить или отменить в любой момент в личном кабинете без скрытых комиссий.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="cta" class="section cta-banner" aria-labelledby="cta-title">
+      <div class="container cta-banner__inner">
+        <div>
+          <h2 id="cta-title" class="cta-banner__title">Готовы ускорить рост вашего продукта?</h2>
+          <p class="cta-banner__text">
+            Запустите первый эксперимент сегодня и посмотрите, как меняется конверсия вашего трафика.
+          </p>
+        </div>
+        <div class="cta-banner__actions">
+          <a class="btn btn--primary btn--lg" href="#top">Создать бесплатный аккаунт</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#top">
+          <span class="brand__mark" aria-hidden="true">B</span>
+          <span class="brand__name">Boostify</span>
+        </a>
+        <p class="footer__copy">Платформа роста и оптимизации конверсии для современных веб-продуктов.</p>
+      </div>
+
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Продукт</h4>
+          <ul>
+            <li><a href="#features">Возможности</a></li>
+            <li><a href="#workflow">Как работает</a></li>
+            <li><a href="#pricing">Тарифы</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Ресурсы</h4>
+          <ul>
+            <li><a href="#faq">Частые вопросы</a></li>
+            <li><a href="#cta">Начать бесплатно</a></li>
+            <li><a href="mailto:hello@boostify.app">hello@boostify.app</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 Boostify. Все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>
